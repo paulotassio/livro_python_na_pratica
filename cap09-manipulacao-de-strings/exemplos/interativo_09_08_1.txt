@@ -1,0 +1,14 @@
+Python na prática — 9. Manipulação de strings
+Seção 9.8
+Sessão no modo interativo: digite as linhas que começam com >>> (sem o >>>) no terminal do Python.
+
+>>> "2026".isdigit()
+True
+>>> "20.5".isdigit()
+False
+>>> "José".isalpha()
+True
+>>> "José Silva".isalpha()
+False
+>>> "abc123".isalnum()
+True

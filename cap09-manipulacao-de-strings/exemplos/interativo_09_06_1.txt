@@ -1,0 +1,11 @@
+Python na prática — 9. Manipulação de strings
+Seção 9.6
+Sessão no modo interativo: digite as linhas que começam com >>> (sem o >>>) no terminal do Python.
+
+>>> telefone = "(85) 99999-1234"
+>>> telefone.replace("(", "").replace(")", "").replace("-", "").replace(" ", "")
+'85999991234'
+>>> "banana".replace("a", "o")
+'bonono'
+>>> "banana".replace("a", "o", 1)
+'bonana'

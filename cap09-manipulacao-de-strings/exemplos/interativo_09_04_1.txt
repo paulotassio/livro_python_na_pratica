@@ -1,0 +1,13 @@
+Python na prática — 9. Manipulação de strings
+Seção 9.4
+Sessão no modo interativo: digite as linhas que começam com >>> (sem o >>>) no terminal do Python.
+
+>>> email = "   ana@email.com  "
+>>> email.strip()
+'ana@email.com'
+>>> email.lstrip()
+'ana@email.com  '
+>>> email.rstrip()
+'   ana@email.com'
+>>> "---título---".strip("-")
+'título'

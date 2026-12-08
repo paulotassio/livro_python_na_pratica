@@ -1,0 +1,12 @@
+Python na prática — 9. Manipulação de strings
+Seção 9.9
+Sessão no modo interativo: digite as linhas que começam com >>> (sem o >>>) no terminal do Python.
+
+>>> "Python".center(14, "*")
+'****Python****'
+>>> "Item".ljust(10, ".") + "R$ 5,00"
+'Item......R$ 5,00'
+>>> "42".rjust(6)
+'    42'
+>>> "7".zfill(3)
+'007'

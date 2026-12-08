@@ -1,0 +1,7 @@
+Python na prática — 10. Funções
+Seção 10.10
+Sessão no modo interativo: digite as linhas que começam com >>> (sem o >>>) no terminal do Python.
+
+>>> quadrado = lambda x: x ** 2
+>>> quadrado(7)
+49

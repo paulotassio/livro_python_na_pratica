@@ -1,0 +1,7 @@
+Python na prática — 11. Módulos e principais bibliotecas
+Seção 11.2
+Sessão no modo interativo: digite as linhas que começam com >>> (sem o >>>) no terminal do Python.
+
+>>> import statistics as st
+>>> st.mean([7, 8, 9])
+8

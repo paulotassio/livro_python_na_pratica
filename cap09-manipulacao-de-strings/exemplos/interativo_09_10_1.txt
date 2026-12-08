@@ -1,0 +1,12 @@
+Python na prática — 9. Manipulação de strings
+Seção 9.10
+Sessão no modo interativo: digite as linhas que começam com >>> (sem o >>>) no terminal do Python.
+
+>>> "abacate" < "banana"
+True
+>>> "Zebra" < "abelha"
+True
+>>> "ana" == "Ana"
+False
+>>> "ana" == "Ana".lower()
+True

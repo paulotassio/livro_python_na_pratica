@@ -1,0 +1,10 @@
+Python na prática — 9. Manipulação de strings
+Seção 9.7
+Sessão no modo interativo: digite as linhas que começam com >>> (sem o >>>) no terminal do Python.
+
+>>> "Python é muito legal".split()
+['Python', 'é', 'muito', 'legal']
+>>> "25/12/2026".split("/")
+['25', '12', '2026']
+>>> "Ana;32;Fortaleza".split(";")
+['Ana', '32', 'Fortaleza']

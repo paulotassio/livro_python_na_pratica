@@ -1,0 +1,17 @@
+Python na prática — 9. Manipulação de strings
+Seção 9.1
+Sessão no modo interativo: digite as linhas que começam com >>> (sem o >>>) no terminal do Python.
+
+>>> texto = "Programação"
+>>> len(texto)
+11
+>>> texto[0]
+'P'
+>>> texto[-1]
+'o'
+>>> texto[0:7]
+'Program'
+>>> texto[::-1]
+'oãçamargorP'
+>>> "gram" in texto
+True

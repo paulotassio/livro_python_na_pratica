@@ -1,0 +1,13 @@
+Python na prática — 11. Módulos e principais bibliotecas
+Seção 11.4
+Sessão no modo interativo: digite as linhas que começam com >>> (sem o >>>) no terminal do Python.
+
+>>> import math
+>>> math.sqrt(2)
+1.4142135623730951
+>>> math.ceil(2.1), math.floor(2.9)
+(3, 2)
+>>> math.factorial(6)
+720
+>>> math.isclose(0.1 + 0.2, 0.3)
+True
