@@ -1,0 +1,8 @@
+Python na prática — 3. Variáveis, tipos de dados e expressões
+Seção 3.3
+Sessão no modo interativo: digite as linhas que começam com >>> (sem o >>>) no terminal do Python.
+
+>>> "Bom" + " " + "dia"
+'Bom dia'
+>>> "-" * 20
+'--------------------'

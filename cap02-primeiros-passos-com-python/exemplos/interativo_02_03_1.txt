@@ -1,0 +1,12 @@
+Python na prática — 2. Primeiros passos com Python
+Seção 2.3
+Sessão no modo interativo: digite as linhas que começam com >>> (sem o >>>) no terminal do Python.
+
+>>> 2 + 3
+5
+>>> 10 * 4
+40
+>>> 7 / 2
+3.5
+>>> "Olá, " + "mundo"
+'Olá, mundo'

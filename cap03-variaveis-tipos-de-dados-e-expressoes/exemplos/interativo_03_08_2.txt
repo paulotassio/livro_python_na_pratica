@@ -1,0 +1,8 @@
+Python na prática — 3. Variáveis, tipos de dados e expressões
+Seção 3.8
+Sessão no modo interativo: digite as linhas que começam com >>> (sem o >>>) no terminal do Python.
+
+>>> 0.1 + 0.2
+0.30000000000000004
+>>> round(0.1 + 0.2, 2)
+0.3

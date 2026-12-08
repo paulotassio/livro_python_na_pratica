@@ -1,0 +1,14 @@
+Python na prática — 3. Variáveis, tipos de dados e expressões
+Seção 3.8
+Sessão no modo interativo: digite as linhas que começam com >>> (sem o >>>) no terminal do Python.
+
+>>> abs(-7)
+7
+>>> max(4, 9, 2)
+9
+>>> min(4, 9, 2)
+2
+>>> pow(2, 3)
+8
+>>> round(2.675, 1)
+2.7
