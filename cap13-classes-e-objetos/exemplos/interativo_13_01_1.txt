@@ -1,0 +1,9 @@
+Python na prática — 13. Classes e objetos
+Seção 13.1
+Sessão no modo interativo: digite as linhas que começam com >>> (sem o >>>) no terminal do Python.
+
+>>> nome = "ana"
+>>> type(nome)
+<class 'str'>
+>>> nome.upper()
+'ANA'

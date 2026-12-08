@@ -1,0 +1,15 @@
+Python na prática — 14. Herança e polimorfismo
+Seção 14.4
+Sessão no modo interativo: digite as linhas que começam com >>> (sem o >>>) no terminal do Python.
+
+>>> class Funcionario: pass
+>>> class Gerente(Funcionario): pass
+>>> g = Gerente()
+>>> isinstance(g, Gerente)
+True
+>>> isinstance(g, Funcionario)
+True
+>>> isinstance(Funcionario(), Gerente)
+False
+>>> issubclass(Gerente, Funcionario)
+True
