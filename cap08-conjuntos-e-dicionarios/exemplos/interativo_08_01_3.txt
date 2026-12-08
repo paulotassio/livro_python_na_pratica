@@ -1,0 +1,10 @@
+Python na prática — 8. Conjuntos e dicionários
+Seção 8.1
+Sessão no modo interativo: digite as linhas que começam com >>> (sem o >>>) no terminal do Python.
+
+>>> inscricoes = ["ana", "bruno", "ana", "carla", "bruno"]
+>>> unicos = set(inscricoes)
+>>> len(unicos)
+3
+>>> sorted(unicos)
+['ana', 'bruno', 'carla']

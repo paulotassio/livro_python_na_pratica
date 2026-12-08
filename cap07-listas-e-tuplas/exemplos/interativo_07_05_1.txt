@@ -1,0 +1,17 @@
+Python na prática — 7. Listas e tuplas
+Seção 7.5
+Sessão no modo interativo: digite as linhas que começam com >>> (sem o >>>) no terminal do Python.
+
+>>> idades = [34, 18, 52, 27]
+>>> sorted(idades)
+[18, 27, 34, 52]
+>>> idades
+[34, 18, 52, 27]
+>>> idades.sort(reverse=True)
+>>> idades
+[52, 34, 27, 18]
+>>> nomes = ["carla", "ana", "Bruno"]
+>>> sorted(nomes)
+['Bruno', 'ana', 'carla']
+>>> sorted(nomes, key=str.lower)
+['ana', 'Bruno', 'carla']

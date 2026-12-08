@@ -1,0 +1,11 @@
+Python na prática — 7. Listas e tuplas
+Seção 7.2
+Sessão no modo interativo: digite as linhas que começam com >>> (sem o >>>) no terminal do Python.
+
+>>> nomes = ["Ana", "Bruno", "Carla", "Davi"]
+>>> nomes[0]
+'Ana'
+>>> nomes[2]
+'Carla'
+>>> nomes[-1]
+'Davi'

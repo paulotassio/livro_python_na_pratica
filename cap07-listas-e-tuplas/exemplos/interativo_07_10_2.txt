@@ -1,0 +1,10 @@
+Python na prática — 7. Listas e tuplas
+Seção 7.10
+Sessão no modo interativo: digite as linhas que começam com >>> (sem o >>>) no terminal do Python.
+
+>>> dia, mes, ano = (25, 12, 2026)
+>>> mes
+12
+>>> nome, idade = "Paulo", 40
+>>> nome
+'Paulo'

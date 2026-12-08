@@ -1,0 +1,11 @@
+Python na prática — 8. Conjuntos e dicionários
+Seção 8.2
+Sessão no modo interativo: digite as linhas que começam com >>> (sem o >>>) no terminal do Python.
+
+>>> aluno = {"nome": "Mariana", "idade": 22, "curso": "Python"}
+>>> aluno["nome"]
+'Mariana'
+>>> aluno["idade"]
+22
+>>> len(aluno)
+3

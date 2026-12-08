@@ -1,0 +1,19 @@
+Python na prática — 7. Listas e tuplas
+Seção 7.4
+Sessão no modo interativo: digite as linhas que começam com >>> (sem o >>>) no terminal do Python.
+
+>>> notas = [7.5, 9.0, 6.0, 9.0, 8.5]
+>>> 9.0 in notas
+True
+>>> 5.0 not in notas
+True
+>>> notas.index(6.0)
+2
+>>> notas.count(9.0)
+2
+>>> sum(notas)
+40.0
+>>> max(notas), min(notas)
+(9.0, 6.0)
+>>> sum(notas) / len(notas)
+8.0

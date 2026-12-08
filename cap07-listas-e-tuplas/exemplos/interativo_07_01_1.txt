@@ -1,0 +1,12 @@
+Python na prática — 7. Listas e tuplas
+Seção 7.1
+Sessão no modo interativo: digite as linhas que começam com >>> (sem o >>>) no terminal do Python.
+
+>>> frutas = ["maçã", "banana", "uva"]
+>>> notas = [7.5, 8.0, 6.5, 9.0]
+>>> mista = ["Ana", 25, 1.65, True]
+>>> vazia = []
+>>> print(frutas)
+['maçã', 'banana', 'uva']
+>>> len(frutas)
+3

@@ -1,0 +1,14 @@
+Python na prática — 8. Conjuntos e dicionários
+Seção 8.1
+Sessão no modo interativo: digite as linhas que começam com >>> (sem o >>>) no terminal do Python.
+
+>>> python = {"Ana", "Bruno", "Carla", "Davi"}
+>>> banco = {"Carla", "Davi", "Elisa"}
+>>> sorted(python | banco)
+['Ana', 'Bruno', 'Carla', 'Davi', 'Elisa']
+>>> sorted(python & banco)
+['Carla', 'Davi']
+>>> sorted(python - banco)
+['Ana', 'Bruno']
+>>> sorted(python ^ banco)
+['Ana', 'Bruno', 'Elisa']

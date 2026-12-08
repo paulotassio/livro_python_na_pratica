@@ -1,0 +1,11 @@
+Python na prática — 7. Listas e tuplas
+Seção 7.9
+Sessão no modo interativo: digite as linhas que começam com >>> (sem o >>>) no terminal do Python.
+
+>>> a = [1, 2, 3]
+>>> c = a.copy()
+>>> c.append(4)
+>>> a
+[1, 2, 3]
+>>> c
+[1, 2, 3, 4]

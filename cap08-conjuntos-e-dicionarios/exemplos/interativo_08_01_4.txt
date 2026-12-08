@@ -1,0 +1,16 @@
+Python na prática — 8. Conjuntos e dicionários
+Seção 8.1
+Sessão no modo interativo: digite as linhas que começam com >>> (sem o >>>) no terminal do Python.
+
+>>> visitantes = set()
+>>> visitantes.add("Rita")
+>>> visitantes.add("João")
+>>> visitantes.add("Rita")
+>>> len(visitantes)
+2
+>>> "João" in visitantes
+True
+>>> visitantes.discard("Pedro")
+>>> visitantes.remove("João")
+>>> visitantes
+{'Rita'}

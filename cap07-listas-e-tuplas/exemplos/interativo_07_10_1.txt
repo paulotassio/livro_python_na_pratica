@@ -1,0 +1,13 @@
+Python na prática — 7. Listas e tuplas
+Seção 7.10
+Sessão no modo interativo: digite as linhas que começam com >>> (sem o >>>) no terminal do Python.
+
+>>> ponto = (3, 7)
+>>> data = (25, 12, 2026)
+>>> data[0]
+25
+>>> len(data)
+3
+>>> unitaria = (5,)
+>>> type(unitaria)
+<class 'tuple'>

@@ -1,0 +1,8 @@
+Python na prática — 7. Listas e tuplas
+Seção 7.10
+Sessão no modo interativo: digite as linhas que começam com >>> (sem o >>>) no terminal do Python.
+
+>>> list((1, 2, 3))
+[1, 2, 3]
+>>> tuple([4, 5, 6])
+(4, 5, 6)

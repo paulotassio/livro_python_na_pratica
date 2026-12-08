@@ -1,0 +1,18 @@
+Python na prática — 8. Conjuntos e dicionários
+Seção 8.2
+Sessão no modo interativo: digite as linhas que começam com >>> (sem o >>>) no terminal do Python.
+
+>>> estoque = {"arroz": 20, "feijão": 15}
+>>> estoque["café"] = 8
+>>> estoque["arroz"] = 18
+>>> estoque
+{'arroz': 18, 'feijão': 15, 'café': 8}
+>>> del estoque["feijão"]
+>>> removido = estoque.pop("café")
+>>> removido
+8
+>>> estoque
+{'arroz': 18}
+>>> estoque.update({"açúcar": 10, "arroz": 25})
+>>> estoque
+{'arroz': 25, 'açúcar': 10}
